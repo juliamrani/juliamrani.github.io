@@ -190,6 +190,21 @@ export const years = [
 					'How an agent learns by trial and error, and why a table is no longer enough when the environment gets complex.',
 				tech: ['Python', 'PyTorch', 'Gymnasium', 'NumPy', 'Matplotlib', 'Jupyter'],
 			},
+			{
+				title: 'Flowshopper - Recommendation System',
+				team: 'Team of 4 · AI team',
+				description:
+					'An online grocery store that suggests the few products that matter to each customer, built by an AI team and a Web team. Everything runs locally, with no external AI service.',
+				contribution: [
+					'Wrote the shared evaluation protocol and the popularity baseline.',
+					'Built "Your usual products" with trends (Precision@5 of 0.79 vs 0.17) and "Buy it again" with gradient boosting (AUC 0.91).',
+					'Added the allergen filter and a short reason under each suggestion.',
+					'Built the FastAPI recommendation API and wrote the README.',
+				],
+				learned:
+					'A simple baseline is hard to beat, and suggesting nothing is better than suggesting the wrong product. I also learned to agree on an interface contract with another team.',
+				tech: ['Python', 'Pandas', 'NumPy', 'Scikit-learn', 'FastAPI', 'Pydantic', 'Pytest', 'Docker'],
+			},
 		],
 	},
 ];
